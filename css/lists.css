@@ -1,0 +1,108 @@
+/* ============================================
+   lists.css — Форматирование списков и меню
+   ============================================ */
+
+ul, ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Горизонтальное навигационное меню --- */
+#main-nav ul {
+  overflow: hidden;
+}
+
+#main-nav ul li {
+  float: left;
+  display: block;
+}
+
+#main-nav ul li a {
+  display: block;
+  padding: 8px 16px;
+}
+
+/* --- Списки виджетов:
+   белый фон, розоватый текст, линии-разделители  --- */
+.widget-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  border: 1px solid #ffaabb;
+  border-top: none;
+}
+
+.widget-list li {
+  padding: 4px 8px;
+  font-size: 12px;
+  border-bottom: 1px solid #ffddee;
+  line-height: 1.5;
+  color: #cc3366;
+}
+
+.widget-list li:last-child {
+  border-bottom: none;
+}
+
+/* Поисковый блок в правом сайдбаре тоже в белом контейнере */
+#sidebar-right .search-box {
+  background-color: #ffffff;
+  border: 1px solid #ffaabb;
+  border-top: none;
+  padding: 6px 7px;
+  margin-bottom: 0;
+}
+
+/* --- Ссылки в виджетах — без анимации сдвига --- */
+.widget-list li a:hover {
+  text-decoration: underline;
+}
+
+/* --- Маркированные списки в статьях --- */
+#content ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+#content ul li {
+  padding: 2px 0;
+  color: #333333;
+  border-bottom: none;
+  font-size: 13px;
+  background: none;
+  border: none;
+}
+
+#content ul li::marker {
+  color: #cc0066;
+}
+
+/* --- Нумерованные списки в статьях --- */
+#content ol {
+  list-style: decimal;
+  padding-left: 20px;
+  margin: 8px 0;
+}
+
+#content ol li {
+  padding: 2px 0;
+  color: #333333;
+  border-bottom: none;
+  font-size: 13px;
+  background: none;
+  border: none;
+}
+
+#content ol li::marker {
+  color: #cc0066;
+  font-weight: bold;
+}
+
+/* --- Активный пункт меню --- */
+#main-nav ul li.current a {
+  background-color: #990044;
+  color: #ffffff;
+}

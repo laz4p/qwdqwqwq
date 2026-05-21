@@ -1,0 +1,54 @@
+/* ============================================
+   images.css — Форматирование изображений
+   ============================================ */
+
+/* --- Фон страницы (уточнение из structure.css) --- */
+body {
+  background-image: url('../images/bg.jpg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 237px;
+  background-color: #fbdfed;
+}
+
+/* --- Хедер --- */
+#site-header {
+  background-image: url('../images/headerbg.jpg');
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 100%;
+}
+
+/* --- Полоса над футером (скрыта) --- */
+#pre-footer {
+  display: none;
+}
+
+/* --- Футер с изображением --- */
+#site-footer {
+  background-image: url('../images/footerbg.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 100% 100%;
+}
+#main-nav {
+  background-image: url('../images/menubg.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 100% 100%;
+}
+
+/* Кнопка поиска — чисто CSS, без фонового изображения */
+.search-box button {
+  background-image: none;
+}
+
+/* --- Изображения в контенте --- */
+#content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 8px auto;
+  border: 2px solid #ffaabb;
+  border-radius: 4px;
+}

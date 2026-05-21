@@ -1,0 +1,164 @@
+/* ============================================
+   text.css — Форматирование текста
+   ============================================ */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* --- Заголовок сайта --- */
+#site-title h1 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffffff;
+  letter-spacing: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 1px 1px 3px #990044;
+}
+
+#site-title h1 span {
+  color: #ffddee;
+}
+
+#site-tagline {
+  font-size: 11px;
+  color: #ffddee;
+  font-style: italic;
+  text-align: right;
+}
+
+/* --- Навигационные ссылки --- */
+#main-nav ul li a {
+  display: block;
+  padding: 8px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+#main-nav ul li a:hover {
+  background-color: #990044;
+  color: #ffffff;
+}
+
+/* --- Заголовки виджетов (шапка как у header) --- */
+.widget-title {
+  font-size: 12px;
+  font-weight: bold;
+  color: #ffffff;
+  background-image: none;
+  background-color: #e00472;
+  padding: 5px 8px;
+  margin-bottom: 0;
+  text-transform: uppercase;
+  border-radius: 6px 6px 0 0;
+}
+
+/* --- Текст внутри виджетов (розоватый) --- */
+.widget-list li {
+  color: #cc3366;
+}
+
+/* --- Заголовок статьи --- */
+.post-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #cc0066;
+  margin-bottom: 4px;
+}
+
+/* --- Дата публикации --- */
+.post-date {
+  font-size: 11px;
+  color: #999999;
+  margin-bottom: 10px;
+}
+
+/* --- Мета-строка статьи --- */
+.post-meta {
+  font-size: 11px;
+  color: #999999;
+  margin-top: 12px;
+  text-align: right;
+  border-top: 1px solid #ffccdd;
+  padding-top: 5px;
+}
+
+/* --- Параграфы в контенте --- */
+#content p {
+  margin-bottom: 8px;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* --- Заголовки H2, H3 в контенте --- */
+#content h2 {
+  font-size: 20px;
+  color: #cc0066;
+  margin-bottom: 4px;
+}
+
+#content h3 {
+  font-size: 14px;
+  color: #cc0066;
+  margin: 10px 0 4px 0;
+}
+
+/* --- Ссылки глобально --- */
+a {
+  color: #cc0066;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #990044;
+}
+
+/* --- Ссылки в виджетах (розоватые) --- */
+.widget-list a {
+  color: #cc3366;
+  font-size: 12px;
+}
+
+.widget-list a:hover {
+  color: #990044;
+  text-decoration: underline;
+}
+
+/* --- Поисковая кнопка --- */
+.search-box button {
+  background-image: url('../images/headerbg.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 100% 100%;
+  background-color: #cc0066;
+  color: #ffffff;
+  font-weight: bold;
+  border: 1px solid #cc0066;
+}
+
+.search-box button:hover {
+  background-color: #990044;
+  background-image: none;
+}
+
+/* --- Footer --- */
+#site-footer p {
+  color: #ffddee;
+  font-size: 11px;
+}
+
+#site-footer a {
+  color: #ffccdd;
+}
+
+#site-footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
